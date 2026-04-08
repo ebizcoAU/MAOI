@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --green:      #0F7B6C;
+  --green-d:    #0a5c51;
+  --green-l:    #e8f5f3;
+  --green-m:    #c5e8e3;
+  --orange:     #F59E0B;
+  --orange-l:   #fff8e6;
+  --orange-d:   #d97706;
+  --bg:         #fafaf9;
+  --white:      #ffffff;
+  --text:       #1a1a1a;
+  --muted:      #6b7280;
+  --hint:       #9ca3af;
+  --border:     #e5e7eb;
+  --card:       #ffffff;
+  --dark:       #111111;
+
+  --px-page:    1rem;
+  --py-section: 3rem;
+  --py-half: 1.5rem;
+  --gap-section: 2rem;
+  --gap-content: 1.25rem;
+
+  --text-display: clamp(2rem, 4.5vw, 4.5rem);
+  --text-h2:      clamp(1.75rem, 3.5vw, 3.2rem);
+  --text-body:    clamp(1rem, 1.2vw, 1.125rem);
+  --text-small:   clamp(0.875rem, 1vw, 1rem);
+  --text-label:   clamp(0.8rem,  0.85vw, 0.9rem);
+}
+
+@media (min-width: 640px)  { :root { --px-page: 2rem;   --py-section: 4rem; --py-half: 2rem;  --gap-section: 2.5rem; } }
+@media (min-width: 768px)  { :root { --px-page: 3rem;   --py-section: 4.5rem; --py-half: 2.25rem; --gap-section: 3rem;   --gap-content: 1.5rem; } }
+@media (min-width: 1024px) { :root { --px-page: 3.5rem; --py-section: 4.5rem; --py-half: 2.25rem; --gap-section: 3.5rem; --gap-content: 1.5rem; } }
+@media (min-width: 1280px) { :root { --px-page: 4rem;   --py-section: 5rem; --py-half: 2.5rem; --gap-section: 4rem; } }
+@media (min-width: 1536px) { :root { --px-page: 5rem;   --py-section: 5.5rem; --py-half: 2.75rem; --gap-section: 5rem; } }
+
+/* ── Reveal animation — visible by default, JS adds .js-ready ── */
+.reveal { opacity: 1; transform: none; }
+.js-ready .reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.js-ready .reveal.visible { opacity: 1; transform: none; }
+
+/* Range input */
+input[type=range] { accent-color: var(--green); }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 3px; }
+
+/* Smooth scroll */
+html { scroll-behavior: smooth; }
+
+body { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Section spacing utilities */
+.py-section-half {
+  padding-top: var(--py-half, 1.5rem);
+  padding-bottom: var(--py-half, 1.5rem);
+}
+.pt-section { padding-top: var(--py-section); }
+.pb-section { padding-bottom: var(--py-section); }
+.pt-section-half { padding-top: var(--py-half, 1.5rem); }
+.pb-section-half { padding-bottom: var(--py-half, 1.5rem); }

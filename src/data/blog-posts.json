@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "ban-hang-bang-giong-noi-la-gi",
+    "title": "Bán hàng bằng giọng nói là gì? Tại sao tiểu thương Việt cần ngay?",
+    "excerpt": "Công nghệ giọng nói AI đang thay đổi cách hàng triệu tiểu thương ghi nhận giao dịch. Không cần gõ, không cần học — chỉ cần nói.",
+    "category": "Hướng dẫn",
+    "categoryColor": "#1DB954",
+    "date": "2026-03-05",
+    "readTime": "5 phút",
+    "author": "Đội ngũ Má ơi",
+    "content": [
+      { "type": "p", "text": "Trong thế giới kinh doanh hiện đại, tốc độ và sự tiện lợi là yếu tố sống còn. Với các tiểu thương Việt Nam — những người bán hàng ở chợ, quán ăn nhỏ, tạp hóa — việc vừa phục vụ khách vừa ghi chép sổ sách là thách thức hàng ngày." },
+      { "type": "h2", "text": "Giọng nói AI hoạt động như thế nào?" },
+      { "type": "p", "text": "Má ơi sử dụng công nghệ GPT-4o để phân tích câu nói tự nhiên của bạn. Chỉ cần nói \"Má ơi, bán 2 ký thịt 300 nghìn tiền mặt\", hệ thống sẽ tự động nhận diện: loại giao dịch (bán), tên hàng (thịt), số lượng (2 ký), giá (300.000đ), và phương thức thanh toán (tiền mặt)." },
+      { "type": "h2", "text": "Lợi ích thực tế cho tiểu thương" },
+      { "type": "p", "text": "Theo khảo sát nội bộ, trung bình mỗi tiểu thương mất 45–60 phút mỗi ngày để ghi chép sổ sách thủ công. Với Má ơi, con số này giảm xuống còn dưới 5 phút — tiết kiệm hơn 40 giờ mỗi tháng." },
+      { "type": "h2", "text": "Ai nên dùng Má ơi?" },
+      { "type": "p", "text": "Má ơi phù hợp với bất kỳ hộ kinh doanh cá thể nào: sạp chợ, quán ăn, tạp hóa, tiệm thuốc, nhà trọ, salon tóc. Bất kỳ ai cần ghi chép nhanh và muốn có sổ sách rõ ràng mà không mất thời gian đều có thể dùng ngay hôm nay." }
+    ]
+  },
+  {
+    "slug": "ke-khai-thue-ho-kinh-doanh-2026",
+    "title": "Hướng dẫn kê khai thuế hộ kinh doanh 2026 — Đơn giản từng bước",
+    "excerpt": "Luật thuế 2026 có nhiều thay đổi quan trọng. Bài viết này hướng dẫn bạn kê khai đúng hạn, đúng mẫu mà không cần thuê kế toán.",
+    "category": "Thuế & Pháp lý",
+    "categoryColor": "#E8381A",
+    "date": "2026-03-01",
+    "readTime": "8 phút",
+    "author": "Đội ngũ Má ơi",
+    "content": [
+      { "type": "p", "text": "Từ năm 2026, Luật Thuế Thu nhập cá nhân và Luật Thuế Giá trị gia tăng có một số điều chỉnh quan trọng ảnh hưởng trực tiếp đến hộ kinh doanh cá thể. Bài viết này tóm tắt những gì bạn cần biết và cần làm." },
+      { "type": "h2", "text": "Các mốc nộp thuế quan trọng năm 2026" },
+      { "type": "p", "text": "Kê khai quý I: trước 30/4. Kê khai quý II: trước 30/7. Kê khai quý III: trước 30/10. Kê khai quý IV và quyết toán năm: trước 31/3/2027. Nộp trễ sẽ bị phạt từ 2–5 triệu đồng tùy mức độ." },
+      { "type": "h2", "text": "Phương pháp khoán hay lợi nhuận thực?" },
+      { "type": "p", "text": "Phương pháp khoán phù hợp với HKD có doanh thu ổn định và chi phí khó chứng minh. Phương pháp lợi nhuận thực tế phù hợp với HKD có nhiều chi phí có hóa đơn, giúp giảm số thuế phải nộp đáng kể." },
+      { "type": "h2", "text": "Má ơi giúp gì trong việc kê khai?" },
+      { "type": "p", "text": "Má ơi tự động tổng hợp toàn bộ doanh thu, chi phí từ sổ sách điện tử của bạn. Chỉ cần nhấn \"Xuất báo cáo thuế\", hệ thống sẽ tạo ra file XML đúng chuẩn để nộp trực tiếp lên cổng eTax của Tổng cục Thuế." }
+    ]
+  },
+  {
+    "slug": "quan-ly-cong-no-khach-hang-hieu-qua",
+    "title": "Quản lý công nợ khách hàng hiệu quả — Đừng để tiền chạy mất",
+    "excerpt": "Bán chịu mà không theo dõi chặt là lý do số 1 khiến nhiều tiểu thương thua lỗ dù doanh thu cao. Đây là cách quản lý công nợ đúng cách.",
+    "category": "Kinh doanh",
+    "categoryColor": "#F5A623",
+    "date": "2026-02-20",
+    "readTime": "6 phút",
+    "author": "Đội ngũ Má ơi",
+    "content": [
+      { "type": "p", "text": "Nhiều tiểu thương than thở: bán cả tháng mà không thấy tiền đâu. Nguyên nhân phổ biến nhất là bán chịu quá nhiều mà không có hệ thống theo dõi. Công nợ chồng chất, khách quên, chủ ngại đòi — và tiền cứ thế bốc hơi." },
+      { "type": "h2", "text": "Những sai lầm thường gặp khi quản lý công nợ" },
+      { "type": "p", "text": "Ghi nợ vào sổ tay dễ thất lạc và sai sót. Không có ngày đáo hạn rõ ràng. Không nhắc nợ định kỳ. Không tách biệt công nợ khách hàng và công nợ nhà cung cấp. Những sai lầm này có thể khiến bạn mất đến 15–20% doanh thu mỗi tháng." },
+      { "type": "h2", "text": "Giải pháp với Má ơi" },
+      { "type": "p", "text": "Chỉ cần nói \"Má ơi, bán rau cải 20 nghìn cho nợ chị Lan\", Má ơi sẽ tự ghi nợ vào hồ sơ chị Lan. Hệ thống tự động nhắc bạn khi công nợ quá hạn và hiển thị toàn bộ lịch sử giao dịch của từng khách." }
+    ]
+  },
+  {
+    "slug": "hoa-don-dien-tu-la-gi-ho-kinh-doanh",
+    "title": "Hóa đơn điện tử cho hộ kinh doanh — Bắt buộc từ 2026?",
+    "excerpt": "Từ 1/7/2026, nhiều hộ kinh doanh sẽ bắt buộc xuất hóa đơn điện tử. Hiểu đúng để chuẩn bị trước, tránh bị phạt.",
+    "category": "Thuế & Pháp lý",
+    "categoryColor": "#E8381A",
+    "date": "2026-02-14",
+    "readTime": "7 phút",
+    "author": "Đội ngũ Má ơi",
+    "content": [
+      { "type": "p", "text": "Nghị định 123/2020/NĐ-CP và các thông tư hướng dẫn quy định lộ trình bắt buộc áp dụng hóa đơn điện tử đối với hộ kinh doanh có doanh thu từ ngưỡng nhất định. Từ 1/7/2026, phạm vi áp dụng mở rộng đáng kể." },
+      { "type": "h2", "text": "Ai bắt buộc phải dùng hóa đơn điện tử?" },
+      { "type": "p", "text": "Hộ kinh doanh có doanh thu trên 1 tỷ đồng/năm bắt buộc phải xuất hóa đơn điện tử từ 1/7/2026. Hộ có doanh thu thấp hơn được khuyến khích và sẽ bắt buộc từ 2027. Các ngành nghề đặc thù như thực phẩm, dược phẩm có lộ trình riêng." },
+      { "type": "h2", "text": "Má ơi hỗ trợ hóa đơn điện tử thế nào?" },
+      { "type": "p", "text": "Tính năng E-Invoice của Má ơi tích hợp trực tiếp với hệ thống của các nhà cung cấp hóa đơn điện tử được Tổng cục Thuế chấp thuận. Chỉ cần một chạm sau mỗi giao dịch, hóa đơn điện tử sẽ được tạo và gửi tự động cho khách hàng." }
+    ]
+  },
+  {
+    "slug": "mo-rong-kinh-doanh-nhieu-co-so",
+    "title": "Mở rộng từ 1 lên nhiều cơ sở — Những điều cần biết trước khi làm",
+    "excerpt": "Mở thêm cửa hàng thứ 2, thứ 3 là ước mơ của nhiều tiểu thương. Nhưng quản lý nhiều cơ sở cùng lúc cần chuẩn bị gì?",
+    "category": "Kinh doanh",
+    "categoryColor": "#F5A623",
+    "date": "2026-02-05",
+    "readTime": "6 phút",
+    "author": "Đội ngũ Má ơi",
+    "content": [
+      { "type": "p", "text": "Nhiều chủ hộ kinh doanh thành công với cơ sở đầu tiên và muốn nhân rộng mô hình. Tuy nhiên, bài toán quản lý nhiều cơ sở cùng lúc — với sổ sách, nhân viên, thuế riêng biệt — là thách thức không nhỏ." },
+      { "type": "h2", "text": "Pháp lý khi mở nhiều cơ sở kinh doanh" },
+      { "type": "p", "text": "Theo quy định hiện hành, một cá nhân có thể đăng ký nhiều hộ kinh doanh tại các địa chỉ khác nhau. Mỗi HKD hoạt động độc lập về pháp lý, kê khai thuế theo địa điểm kinh doanh và có mã số thuế riêng." },
+      { "type": "h2", "text": "Quản lý tập trung với Má ơi" },
+      { "type": "p", "text": "Tính năng Đa cơ sở của Má ơi cho phép bạn quản lý tất cả cửa hàng dưới một tài khoản CCCD duy nhất. Chuyển đổi giữa các cơ sở chỉ bằng một chạm, xem báo cáo tổng hợp toàn bộ hoặc từng cơ sở riêng lẻ." }
+    ]
+  },
+  {
+    "slug": "tinh-luong-bao-hiem-dung-luat-2026",
+    "title": "Tính lương và bảo hiểm đúng luật 2026 — Tránh bị phạt",
+    "excerpt": "Tỷ lệ BHXH, BHYT, BHTN 2026 có thay đổi. Tính sai có thể bị truy thu và phạt nặng. Bài viết này giúp bạn tính đúng ngay lần đầu.",
+    "category": "Nhân sự",
+    "categoryColor": "#6496ff",
+    "date": "2026-01-28",
+    "readTime": "7 phút",
+    "author": "Đội ngũ Má ơi",
+    "content": [
+      { "type": "p", "text": "Nhiều chủ hộ kinh doanh có thuê nhân viên nhưng không nắm rõ quy định về bảo hiểm xã hội và thuế thu nhập cá nhân. Sai sót trong tính lương không chỉ gây mất lòng tin nhân viên mà còn có thể dẫn đến truy thu và phạt hành chính." },
+      { "type": "h2", "text": "Tỷ lệ bảo hiểm bắt buộc 2026" },
+      { "type": "p", "text": "Nhân viên đóng: BHXH 7% + BHYT 1.5% + BHTN 1% = tổng 9.5% lương. Chủ sử dụng lao động đóng thêm: BHXH 17.5% + BHYT 3% + BHTN 1% = tổng 21.5% lương. Đây là mức bắt buộc cho hợp đồng lao động từ 1 tháng trở lên." },
+      { "type": "h2", "text": "Mức lương tối thiểu vùng 2026" },
+      { "type": "p", "text": "Vùng I (TP.HCM, Hà Nội): 4.960.000đ/tháng. Vùng II: 4.410.000đ/tháng. Vùng III: 3.860.000đ/tháng. Vùng IV: 3.450.000đ/tháng. Má ơi tự động áp dụng mức lương tối thiểu theo vùng khi bạn thiết lập địa chỉ cơ sở kinh doanh." }
+    ]
+  }
+]
